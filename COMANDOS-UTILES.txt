@@ -1,0 +1,165 @@
+═══════════════════════════════════════════════════════════
+  COMANDOS ÚTILES - PORTAFOLIO ALEJANDRA CRUZ VARGAS
+═══════════════════════════════════════════════════════════
+
+📂 NAVEGAR AL PROYECTO
+──────────────────────────────────────────────────────────
+cd Portafolio-Alejandra
+
+
+🚀 DESARROLLO
+──────────────────────────────────────────────────────────
+# Iniciar servidor de desarrollo
+npm run dev
+
+# El sitio estará en: http://localhost:5173
+# Presiona Ctrl + C para detener el servidor
+
+
+🏗️ PRODUCCIÓN
+──────────────────────────────────────────────────────────
+# Crear build optimizado
+npm run build
+
+# Vista previa del build
+npm run preview
+
+
+📦 GESTIÓN DE DEPENDENCIAS
+──────────────────────────────────────────────────────────
+# Instalar dependencias (ya hecho)
+npm install
+
+# Actualizar dependencias
+npm update
+
+# Ver dependencias instaladas
+npm list
+
+
+🔧 SOLUCIÓN DE PROBLEMAS
+──────────────────────────────────────────────────────────
+# Si hay errores, reinstalar dependencias
+rmdir /s /q node_modules
+npm install
+
+# Limpiar caché de npm
+npm cache clean --force
+
+
+📸 AGREGAR IMÁGENES
+──────────────────────────────────────────────────────────
+# Ubicación de las imágenes:
+public/images/profile-photo.jpg    (Tu foto de perfil)
+public/images/banner-legal.jpg     (Banner de fondo - opcional)
+
+
+✏️ EDITAR CONTENIDO
+──────────────────────────────────────────────────────────
+# Toda la información está en:
+src/data/portfolioData.js
+
+# Abrir con tu editor favorito:
+notepad src/data/portfolioData.js
+# o
+code src/data/portfolioData.js
+
+
+🎨 CAMBIAR COLORES
+──────────────────────────────────────────────────────────
+# Editar archivo:
+tailwind.config.js
+
+# Buscar sección "colors" y modificar:
+primary: '#1e3a8a'    (Azul marino)
+secondary: '#d4af37'  (Dorado)
+
+
+🌐 PUBLICAR EN INTERNET
+──────────────────────────────────────────────────────────
+
+OPCIÓN 1: VERCEL (Recomendado)
+─────────────────────────────
+1. Instalar Vercel CLI:
+   npm install -g vercel
+
+2. Publicar:
+   vercel
+
+3. Seguir instrucciones en pantalla
+
+
+OPCIÓN 2: NETLIFY
+─────────────────────────────
+1. Crear build:
+   npm run build
+
+2. Ir a: https://app.netlify.com/drop
+
+3. Arrastrar carpeta "dist" al navegador
+
+
+OPCIÓN 3: GITHUB PAGES
+─────────────────────────────
+1. Crear repositorio en GitHub
+
+2. Subir código:
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git remote add origin [URL-DE-TU-REPO]
+   git push -u origin main
+
+3. Configurar GitHub Pages en Settings
+
+
+📱 PROBAR EN MÓVIL
+──────────────────────────────────────────────────────────
+1. Iniciar servidor: npm run dev
+
+2. Buscar en la terminal la línea que dice:
+   Network: http://192.168.X.X:5173
+
+3. Abrir esa dirección en tu celular
+   (Debe estar en la misma red WiFi)
+
+
+🔍 VERIFICAR ERRORES
+──────────────────────────────────────────────────────────
+# Ver si hay errores de sintaxis
+npm run build
+
+# Si hay errores, se mostrarán en la terminal
+
+
+📖 DOCUMENTACIÓN
+──────────────────────────────────────────────────────────
+README.md              - Documentación completa (inglés)
+INSTRUCCIONES.md       - Guía rápida (español)
+RESUMEN-PROYECTO.md    - Resumen del proyecto
+COMANDOS-UTILES.txt    - Este archivo
+
+
+💡 TIPS RÁPIDOS
+──────────────────────────────────────────────────────────
+✓ Usa fotos profesionales de alta calidad
+✓ Mantén el contenido actualizado
+✓ Prueba en diferentes navegadores
+✓ Comparte el link con colegas
+✓ Actualiza tu información regularmente
+
+
+🆘 AYUDA
+──────────────────────────────────────────────────────────
+Si tienes problemas:
+
+1. Lee INSTRUCCIONES.md
+2. Lee README.md
+3. Verifica que Node.js esté instalado: node --version
+4. Verifica que npm esté instalado: npm --version
+5. Reinstala dependencias (ver sección "Solución de Problemas")
+
+
+═══════════════════════════════════════════════════════════
+  ¡Tu portafolio está listo! Solo ejecuta: npm run dev
+═══════════════════════════════════════════════════════════
