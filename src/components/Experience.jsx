@@ -13,7 +13,7 @@ const Experience = () => {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary text-center mb-4">
+          <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-800 text-center mb-4">
             Experiencia Laboral
           </h2>
           <div className="w-24 h-1 bg-secondary mx-auto mb-12"></div>
@@ -33,7 +33,7 @@ const Experience = () => {
                 <div className="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
                   <div className="flex items-start justify-between mb-4">
                     <div>
-                      <h3 className="text-xl font-serif font-semibold text-primary mb-1">
+                      <h3 className="text-xl font-serif font-semibold text-gray-800 mb-1">
                         {job.position}
                       </h3>
                       <p className="text-lg text-gray-700 font-medium">{job.company}</p>

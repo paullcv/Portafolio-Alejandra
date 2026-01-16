@@ -13,7 +13,7 @@ const Languages = () => {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary text-center mb-4">
+          <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-800 text-center mb-4">
             Idiomas
           </h2>
           <div className="w-24 h-1 bg-secondary mx-auto mb-12"></div>
@@ -31,7 +31,7 @@ const Languages = () => {
                 <div className="mb-4">
                   <FaGlobe className="text-4xl text-secondary mx-auto" />
                 </div>
-                <h3 className="text-xl font-serif font-semibold text-primary mb-2">
+                <h3 className="text-xl font-serif font-semibold text-gray-800 mb-2">
                   {lang.language}
                 </h3>
                 <p className="text-gray-600 mb-4">{lang.level}</p>

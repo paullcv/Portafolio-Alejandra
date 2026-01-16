@@ -32,7 +32,7 @@ const Contact = () => {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary text-center mb-4">
+          <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-800 text-center mb-4">
             Contacto
           </h2>
           <div className="w-24 h-1 bg-secondary mx-auto mb-12"></div>
@@ -40,36 +40,36 @@ const Contact = () => {
           <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
             {/* Contact Info */}
             <div>
-              <h3 className="text-2xl font-serif font-semibold text-primary mb-6">
+              <h3 className="text-2xl font-serif font-semibold text-gray-800 mb-6">
                 Información de Contacto
               </h3>
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="bg-primary p-3 rounded-full">
+                  <div className="bg-secondary p-3 rounded-full">
                     <FaMapMarkerAlt className="text-2xl text-white" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-primary mb-1">Ubicación</h4>
+                    <h4 className="font-semibold text-gray-800 mb-1">Ubicación</h4>
                     <p className="text-gray-600">{personalInfo.location}</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="bg-primary p-3 rounded-full">
+                  <div className="bg-secondary p-3 rounded-full">
                     <FaPhone className="text-2xl text-white" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-primary mb-1">Teléfono</h4>
+                    <h4 className="font-semibold text-gray-800 mb-1">Teléfono</h4>
                     <p className="text-gray-600">{personalInfo.phone}</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="bg-primary p-3 rounded-full">
+                  <div className="bg-secondary p-3 rounded-full">
                     <FaEnvelope className="text-2xl text-white" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-primary mb-1">Email</h4>
+                    <h4 className="font-semibold text-gray-800 mb-1">Email</h4>
                     <p className="text-gray-600">{personalInfo.email}</p>
                   </div>
                 </div>
@@ -79,7 +79,7 @@ const Contact = () => {
                     <FaWhatsapp className="text-2xl text-white" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-primary mb-1">WhatsApp</h4>
+                    <h4 className="font-semibold text-gray-800 mb-1">WhatsApp</h4>
                     <a
                       href={`https://wa.me/${personalInfo.whatsapp}`}
                       target="_blank"
@@ -95,7 +95,7 @@ const Contact = () => {
 
             {/* Contact Form */}
             <div>
-              <h3 className="text-2xl font-serif font-semibold text-primary mb-6">
+              <h3 className="text-2xl font-serif font-semibold text-gray-800 mb-6">
                 Envíame un Mensaje
               </h3>
               <form onSubmit={handleSubmit} className="space-y-4">
@@ -161,7 +161,7 @@ const Contact = () => {
 
                 <button
                   type="submit"
-                  className="w-full bg-primary hover:bg-primary-dark text-white font-semibold py-3 rounded-lg transition-colors duration-300"
+                  className="w-full bg-secondary hover:bg-secondary-light text-white font-semibold py-3 rounded-lg transition-colors duration-300"
                 >
                   Enviar Mensaje
                 </button>

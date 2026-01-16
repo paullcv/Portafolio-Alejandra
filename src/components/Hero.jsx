@@ -16,7 +16,7 @@ const Hero = () => {
           backgroundImage: `url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070')`,
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/95 to-primary-dark/90"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-stone-50/95 to-rose-50/90"></div>
       </div>
 
       {/* Content */}
@@ -28,7 +28,7 @@ const Hero = () => {
         >
           {/* Profile Photo */}
           <div className="mb-8 flex justify-center">
-            <div className="w-48 h-48 rounded-full border-4 border-secondary shadow-2xl overflow-hidden bg-gradient-to-br from-primary to-primary-dark">
+            <div className="w-48 h-48 rounded-full border-4 border-secondary shadow-2xl overflow-hidden bg-gradient-to-br from-stone-100 to-rose-100">
               <img
                 src="/images/profile-photo.jpg"
                 alt="Alejandra Cruz Vargas"
@@ -41,13 +41,13 @@ const Hero = () => {
           </div>
 
           {/* Name and Title */}
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-white mb-4">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-gray-800 mb-4">
             {personalInfo.name}
           </h1>
-          <p className="text-2xl md:text-3xl text-secondary mb-4 font-serif">
+          <p className="text-2xl md:text-3xl text-gray-700 mb-4 font-serif">
             {personalInfo.title}
           </p>
-          <p className="text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
+          <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
             {personalInfo.tagline}
           </p>
 
@@ -55,7 +55,7 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <a
               href={`mailto:${personalInfo.email}`}
-              className="flex items-center gap-2 bg-secondary hover:bg-secondary-light text-primary px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg"
+              className="flex items-center gap-2 bg-secondary hover:bg-secondary-light text-white px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg"
             >
               <FaEnvelope />
               Enviar Email
@@ -63,7 +63,7 @@ const Hero = () => {
             <a
               href="/cv/CV-Alejandra-Cruz-Vargas.docx"
               download
-              className="flex items-center gap-2 bg-white hover:bg-gray-100 text-primary px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg border-2 border-secondary"
+              className="flex items-center gap-2 bg-white hover:bg-gray-100 text-gray-700 px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg border-2 border-secondary"
             >
               <FaDownload />
               Descargar CV
@@ -78,8 +78,8 @@ const Hero = () => {
         animate={{ y: [0, 10, 0] }}
         transition={{ repeat: Infinity, duration: 1.5 }}
       >
-        <div className="w-6 h-10 border-2 border-white rounded-full flex justify-center">
-          <div className="w-1 h-3 bg-white rounded-full mt-2"></div>
+        <div className="w-6 h-10 border-2 border-gray-600 rounded-full flex justify-center">
+          <div className="w-1 h-3 bg-gray-600 rounded-full mt-2"></div>
         </div>
       </motion.div>
     </section>

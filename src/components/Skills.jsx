@@ -13,7 +13,7 @@ const Skills = () => {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary text-center mb-4">
+          <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-800 text-center mb-4">
             Habilidades
           </h2>
           <div className="w-24 h-1 bg-secondary mx-auto mb-12"></div>
@@ -21,7 +21,7 @@ const Skills = () => {
           <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
             {/* Professional Skills */}
             <div>
-              <h3 className="text-2xl font-serif font-semibold text-primary mb-6">
+              <h3 className="text-2xl font-serif font-semibold text-gray-800 mb-6">
                 Habilidades Profesionales
               </h3>
               <div className="space-y-3">
@@ -43,7 +43,7 @@ const Skills = () => {
 
             {/* Technical Skills */}
             <div>
-              <h3 className="text-2xl font-serif font-semibold text-primary mb-6">
+              <h3 className="text-2xl font-serif font-semibold text-gray-800 mb-6">
                 Conocimientos Informáticos
               </h3>
               <div className="space-y-3">

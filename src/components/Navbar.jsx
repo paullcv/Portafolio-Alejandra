@@ -26,11 +26,11 @@ const Navbar = () => {
   return (
     <nav
       className={`fixed w-full z-50 transition-all duration-300 ${
-        scrolled ? 'bg-primary shadow-lg py-4' : 'bg-transparent py-6'
+        scrolled ? 'bg-stone-100 shadow-lg py-4' : 'bg-stone-100/80 py-6'
       }`}
     >
       <div className="container-custom flex justify-between items-center px-4">
-        <a href="#hero" className="text-2xl font-serif font-bold text-white">
+        <a href="#hero" className="text-2xl font-serif font-bold text-gray-800">
           <span className="text-secondary">AC</span>V
         </a>
 
@@ -40,7 +40,7 @@ const Navbar = () => {
             <a
               key={link.name}
               href={link.href}
-              className="text-white hover:text-secondary transition-colors duration-300"
+              className="text-gray-700 hover:text-secondary transition-colors duration-300"
             >
               {link.name}
             </a>
@@ -50,7 +50,7 @@ const Navbar = () => {
         {/* Mobile Menu Button */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden text-white text-2xl"
+          className="md:hidden text-gray-800 text-2xl"
         >
           {isOpen ? <FaTimes /> : <FaBars />}
         </button>
@@ -63,7 +63,7 @@ const Navbar = () => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-primary-dark"
+            className="md:hidden bg-stone-200"
           >
             <div className="flex flex-col space-y-4 px-4 py-6">
               {navLinks.map((link) => (
@@ -71,7 +71,7 @@ const Navbar = () => {
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsOpen(false)}
-                  className="text-white hover:text-secondary transition-colors duration-300"
+                  className="text-gray-700 hover:text-secondary transition-colors duration-300"
                 >
                   {link.name}
                 </a>

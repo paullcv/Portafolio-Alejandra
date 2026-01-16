@@ -1,7 +1,7 @@
-import React from 'react';
-import { FaMapMarkerAlt, FaPhone, FaEnvelope } from 'react-icons/fa';
-import { motion } from 'framer-motion';
-import { personalInfo } from '../data/portfolioData';
+import React from "react";
+import { FaMapMarkerAlt, FaPhone, FaEnvelope } from "react-icons/fa";
+import { motion } from "framer-motion";
+import { personalInfo } from "../data/portfolioData";
 
 const About = () => {
   return (
@@ -13,7 +13,7 @@ const About = () => {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary text-center mb-4">
+          <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-800 text-center mb-4">
             Sobre Mí
           </h2>
           <div className="w-24 h-1 bg-secondary mx-auto mb-12"></div>
@@ -27,7 +27,7 @@ const About = () => {
               <div className="flex items-center justify-center gap-3 bg-white p-6 rounded-lg shadow-md">
                 <FaMapMarkerAlt className="text-3xl text-secondary" />
                 <div>
-                  <p className="font-semibold text-primary">Ubicación</p>
+                  <p className="font-semibold text-gray-800">Ubicación</p>
                   <p className="text-gray-600">{personalInfo.location}</p>
                 </div>
               </div>
@@ -35,7 +35,7 @@ const About = () => {
               <div className="flex items-center justify-center gap-3 bg-white p-6 rounded-lg shadow-md">
                 <FaPhone className="text-3xl text-secondary" />
                 <div>
-                  <p className="font-semibold text-primary">Teléfono</p>
+                  <p className="font-semibold text-gray-800">Teléfono</p>
                   <p className="text-gray-600">{personalInfo.phone}</p>
                 </div>
               </div>
@@ -43,7 +43,7 @@ const About = () => {
               <div className="flex items-center justify-center gap-3 bg-white p-6 rounded-lg shadow-md">
                 <FaEnvelope className="text-3xl text-secondary" />
                 <div>
-                  <p className="font-semibold text-primary">Email</p>
+                  <p className="font-semibold text-gray-800">Email</p>
                   <p className="text-gray-600 text-sm">{personalInfo.email}</p>
                 </div>
               </div>

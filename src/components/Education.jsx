@@ -13,7 +13,7 @@ const Education = () => {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary text-center mb-4">
+          <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-800 text-center mb-4">
             Formación Académica
           </h2>
           <div className="w-24 h-1 bg-secondary mx-auto mb-12"></div>
@@ -31,13 +31,13 @@ const Education = () => {
                 <div className="flex items-start gap-4">
                   <FaGraduationCap className="text-3xl text-secondary mt-1" />
                   <div>
-                    <h3 className="text-xl font-serif font-semibold text-primary mb-2">
+                    <h3 className="text-xl font-serif font-semibold text-gray-800 mb-2">
                       {edu.degree}
                     </h3>
                     <p className="text-gray-700 font-medium mb-1">{edu.institution}</p>
                     <p className="text-gray-600 text-sm mb-1">{edu.location}</p>
                     <p className="text-secondary font-medium mb-2">{edu.period}</p>
-                    <span className="inline-block bg-primary text-white text-xs px-3 py-1 rounded-full">
+                    <span className="inline-block bg-secondary text-white text-xs px-3 py-1 rounded-full">
                       {edu.status}
                     </span>
                   </div>

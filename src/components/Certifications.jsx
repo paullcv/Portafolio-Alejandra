@@ -13,7 +13,7 @@ const Certifications = () => {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary text-center mb-4">
+          <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-800 text-center mb-4">
             Certificaciones y Seminarios
           </h2>
           <div className="w-24 h-1 bg-secondary mx-auto mb-12"></div>
@@ -32,7 +32,7 @@ const Certifications = () => {
                   <FaCertificate className="text-3xl text-secondary" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-semibold text-primary mb-2">
+                  <h3 className="text-lg font-semibold text-gray-800 mb-2">
                     {cert.title}
                   </h3>
                   <p className="text-gray-700 mb-1">{cert.institution}</p>

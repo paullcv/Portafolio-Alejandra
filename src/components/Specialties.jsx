@@ -1,7 +1,12 @@
-import React from 'react';
-import { FaGavel, FaFileContract, FaBuilding, FaHandshake } from 'react-icons/fa';
-import { motion } from 'framer-motion';
-import { specialties } from '../data/portfolioData';
+import React from "react";
+import {
+  FaGavel,
+  FaFileContract,
+  FaBuilding,
+  FaHandshake,
+} from "react-icons/fa";
+import { motion } from "framer-motion";
+import { specialties } from "../data/portfolioData";
 
 const iconMap = {
   FaGavel: FaGavel,
@@ -20,7 +25,7 @@ const Specialties = () => {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary text-center mb-4">
+          <h2 className="text-4xl md:text-5xl font-serif font-bold text-gray-800 text-center mb-4">
             Áreas de Práctica
           </h2>
           <div className="w-24 h-1 bg-secondary mx-auto mb-12"></div>
@@ -37,10 +42,10 @@ const Specialties = () => {
                   viewport={{ once: true }}
                   className="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 text-center group"
                 >
-                  <div className="inline-block p-4 bg-primary rounded-full mb-4 group-hover:bg-secondary transition-colors duration-300">
+                  <div className="inline-block p-4 bg-secondary rounded-full mb-4 group-hover:bg-secondary-light transition-colors duration-300">
                     <Icon className="text-4xl text-white" />
                   </div>
-                  <h3 className="text-xl font-serif font-semibold text-primary mb-3">
+                  <h3 className="text-xl font-serif font-semibold text-gray-800 mb-3">
                     {specialty.title}
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
